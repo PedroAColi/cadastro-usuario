@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cadastro de Usuário</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header>
+      <h1>Cadastro de Usuário</h1>
+      <p>Use o formulário para criar, buscar, atualizar ou deletar um usuário.</p>
+    </header>
+
+    <section class="card form-card">
+      <h2>Dados do usuário</h2>
+      <div class="field-group">
+        <label for="id">ID (apenas para atualizar)</label>
+        <input id="id" type="number" placeholder="123" />
+      </div>
+      <div class="field-group">
+        <label for="nome">Nome</label>
+        <input id="nome" type="text" placeholder="Maria Silva" />
+      </div>
+      <div class="field-group">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="maria@exemplo.com" />
+      </div>
+      <div class="field-group">
+        <label for="phone">Telefone</label>
+        <input id="phone" type="text" placeholder="(11) 99999-9999" />
+      </div>
+
+      <div class="button-row">
+        <button id="createBtn">Criar</button>
+        <button id="searchBtn">Buscar</button>
+        <button id="updateBtn">Atualizar</button>
+        <button id="deleteBtn">Deletar</button>
+      </div>
+    </section>
+
+    <section class="card status-card">
+      <h2>Resultado</h2>
+      <div id="message" class="message">Preencha o formulário e use um botão para começar.</div>
+      <pre id="result" class="result"></pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
